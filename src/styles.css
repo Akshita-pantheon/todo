@@ -1,0 +1,23 @@
+/* You can add global styles to this file, and also import other style files */
+body{
+    background-image: url("https://images.pexels.com/photos/7232493/pexels-photo-7232493.jpeg?auto=compress&cs=tinysrgb&w=600");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.box-shadow{
+    -webkit-box-shadow: 0px 0px 33px -10px rgba(71,114,254,1);
+    -moz-box-shadow: 0px 0px 33px -10px rgba(71,114,254,1);
+    box-shadow: 0px 0px 33px -10px rgba(71,114,254,1);
+}
+input[type=text]{
+    background-color: whitesmoke;
+    height: 60px;
+    padding-left: 20px;
+}
+.btn-todo{
+    height: 60px!important;
+    background-color: lightblue!important;
+    color: blue!important;
+    border: none!important;
+}

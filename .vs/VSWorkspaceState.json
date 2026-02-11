@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.angular",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\category",
+    "\\src\\app\\layouts",
+    "\\src\\app\\layouts\\footer",
+    "\\src\\app\\layouts\\navbar",
+    "\\src\\app\\service",
+    "\\src\\app\\todo"
+  ],
+  "SelectedNode": "\\package.json",
+  "PreviewInSolutionExplorer": false
+}

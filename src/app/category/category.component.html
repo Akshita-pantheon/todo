@@ -1,0 +1,39 @@
+<div class="row justify-content-center md-3">
+    <div class="col-md-4 text-center">
+        <h1>TODO CATEGORIES</h1>
+        <p class="text-info">Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse delectus officiis est laudantium vitae ex. </p>
+    </div>
+</div>
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <form #f = "ngForm" (ngSubmit)="onSubmit(f)" class="form-inline d-flex align-items-center">
+            <div class="form-group flex-grow-1 ">
+                <input type="text" placeholder="Add new categories here" name="categoryName" class="form-control w-100 box-shadow" ngModel>
+            </div>
+            <button type="submit" class="btn btn-primary btn-todo w-25 ml-2 box-shadow" >Add</button>
+        </form>
+    </div>
+</div>
+
+<div class="row categories-list">
+    <div class="col-md-3">
+        <div class="card box-shadow">
+            <div class="card-body">
+                <div class="clearfix">
+                    <div class="float-left">
+                        <div class="badge badge-primary">CATEGORY</div>
+                    </div>
+                    <div class="float-right cat-tools">
+                        <small><i class="fa fa-pencil-alt text-success"></i></small>
+                        <small><i class="fas fa-trash text-danger"></i></small>
+                    </div>
+                </div>
+                <div class="todo-content">
+                    <h3>Category</h3>
+                    <small class="text-secondary">Lorem ipsum dolor sit amet consectetur adipisicing elit.</small>
+                </div>
+                <span class="badge badge-danger">3 - Todos</span>
+            </div>
+        </div>
+    </div>
+</div>

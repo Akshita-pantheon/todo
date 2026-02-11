@@ -1,0 +1,41 @@
+/* input[type=text]{
+    background-color: whitesmoke;
+    height: 60px;
+    padding-left: 20px;
+}
+.btn-todo{
+    height: 60px;
+    background-color: lightblue;
+    color: blue;
+    border: none;
+} */
+
+.card{
+    border: none;
+    border-left: 5px solid lightblue;
+    margin-top: 50px;
+    border-top-left-radius: 30px;
+}
+.badge-primary{
+    background-color:lightgreen;
+    color: blue;
+}
+.badge-danger{
+    background-color:lightgreen ;
+    color: red ;
+    margin-top: 50px;
+}
+.cat-tools{
+    display: none;
+}
+.cat-tools i {
+    margin: 0px 5px;
+    cursor: pointer;
+}
+.categories-list .card:hover{
+    cursor: pointer;
+    background-color: lightpink;
+}
+.categories-list .card:hover .cat-tools{
+    display: inline;
+}
